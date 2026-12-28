@@ -23,7 +23,7 @@
 * `ColumnTransformer` і `Pipeline` для захисту від витоку даних.
 
 ## Досліджені моделі
-* Logistic Regression (ПР4 — виконано)
+* Logistic Regression (ПР4)
 * k-NN (ПР5)
 * Gaussian Naive Bayes (ПР5)
 * LDA (ПР5)
@@ -34,10 +34,10 @@
 | Модель | Найкращі параметри | CV F1 | CV F1 std | CV Recall | CV ROC AUC |
 |---|---|---:|---:|---:|---:|
 | Logistic Regression | `l2`, `C=10.0` | 0.8363 | 0.0127 | 0.8016 | 0.9002 |
-| k-NN | … | … | … | … | … |
-| GaussianNB | – | … | … | … | … |
-| LDA | … | … | … | … | … |
-| QDA | … | … | … | … | … |
+| k-NN | `k=3`, `manhattan` | 0.8175 | 0.0304 | 0.7917 | 0.8768 |
+| LDA | `svd` (default) | 0.8128 | 0.0257 | 0.7656 | 0.8993 |
+| QDA | `reg_param=0.1` | 0.7962 | 0.0271 | 0.7743 | 0.8680 |
+| GaussianNB | default | 0.7495 | 0.0215 | 0.8458 | 0.8773 |
 | SVM | … | … | … | … | … |
 
 ## Фінальна модель і test-результат
@@ -47,4 +47,5 @@
 * [Notebook ПР4](notebooks/PR04_Hychka_Daryna.ipynb)
 * Дані: `data/heart_disease.csv`
 * Графік ПР4: `reports/pr04_lr_f1_vs_C.png`
+* Графіки ПР5: `reports/pr05_knn_f1_vs_k.png`, `reports/pr05_gnb_histograms.png`
 * Фінальні артефакти ПР7 (з’являться пізніше): `reports/cv_model_comparison.csv`, `reports/final_test_metrics.csv`, `models/best_classifier.joblib`
